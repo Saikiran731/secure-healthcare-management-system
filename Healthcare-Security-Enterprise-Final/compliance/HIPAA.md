@@ -1,0 +1,1 @@
+HIPAA compliance guidelines implemented with encryption, audit logging, and access control.
