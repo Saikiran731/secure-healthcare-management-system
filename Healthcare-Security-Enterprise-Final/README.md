@@ -1,18 +1,55 @@
-# Secure Healthcare Management System - Enterprise
+🏥 Secure Healthcare Enterprise Management System
 
-## Features
-- OAuth2 + JWT Authentication
-- RBAC with Method Security
-- AES-256 Encryption
-- Audit Logging (AOP)
-- Redis Support
-- Micrometer Monitoring
-- Actuator Health Checks
-- Security Documentation & Compliance
+      A production-ready, enterprise-level healthcare management system developed using modern Spring ecosystem technologies.
 
-## Run
-mvn clean install
-mvn spring-boot:run
+🚀 Features
 
-Actuator: /actuator
-H2 Console: /h2-console
+      🔐 JWT-based Authentication & Authorization
+      
+      👥 Role-Based Access Control (ADMIN, DOCTOR, PATIENT)
+      
+      🛡️ Spring Security Integration
+      
+      📊 Monitoring & Logging
+      
+      📁 Compliance & Audit Management
+      
+      🗄️ Secure Database Integration
+      
+      🧪 Structured Enterprise Architecture
+
+🛠️ Tech Stack
+
+      Java 17+
+      
+      Spring Boot
+      
+      Spring Security
+      
+      JWT Authentication
+      
+      Maven
+      
+      MySQL / H2
+      
+      REST APIs
+
+🏗️ Architecture
+
+      Layered enterprise architecture:
+      
+      Controller Layer
+      
+      Service Layer
+      
+      Repository Layer
+      
+      Security Configuration
+      
+      Compliance Module
+      
+      Monitoring Module
+
+🎯 Project Goal
+
+      To demonstrate implementation of enterprise-level security, compliance, and monitoring mechanisms in a healthcare system environment.
